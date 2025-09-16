@@ -1,0 +1,118 @@
+html,
+body {
+  font-family: var(--font-sans, "Montserrat", sans-serif);
+}
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.cardHeader {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.cardDescription {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.tabsList {
+  display: flex;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.tabsTrigger {
+  flex: 1;
+  padding: 0.5rem 0;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  background: #f7f7f7;
+  font-weight: 600;
+  color: #555;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tabsTrigger:hover {
+  background: #eaeaea;
+}
+
+.tabsTriggerActive {
+  background: #5b0085;
+  color: white;
+}
+
+/* Форми */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroupLabel {
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.formGroupInput {
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.formGroupInput:focus {
+  border-color: #5b0085;
+  box-shadow: 0 0 0 2px rgba(0, 112, 243, 0.2);
+  outline: none;
+}
+
+.button {
+  padding: 0.7rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: #5b0085;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background-color: #5b0085;
+}
